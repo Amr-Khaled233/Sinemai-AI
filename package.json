@@ -2,7 +2,7 @@
   "name": "sinemai-ai",
   "version": "0.1.0",
   "private": true,
-  "description": "Sinemai AI — film & ad production intelligence platform (script breakdown, equipment, DOP & vendor matching)",
+  "description": "Sinemai AI \u2014 film & ad production intelligence platform (script breakdown, equipment, DOP & vendor matching)",
   "scripts": {
     "dev": "next dev",
     "build": "prisma generate && next build",
@@ -36,13 +36,13 @@
     "next": "15.5.29",
     "next-auth": "4.24.15",
     "next-intl": "^4.14.6",
-    "nodemailer": "7.0.13",
+    "nodemailer": "10.6.3",
     "react": "19.2.8",
     "react-dom": "19.2.8",
     "tailwind-merge": "2.6.0",
     "unpdf": "1.8.1",
     "write-excel-file": "^4.1.1",
-    "zod": "3.25.76"
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@electric-sql/pglite": "^0.5.8",
@@ -55,7 +55,7 @@
     "autoprefixer": "^10.4.20",
     "eslint": "^9.0.0",
     "eslint-config-next": "15.5.29",
-    "postcss": "^8.4.49",
+    "postcss": "^8.5.23",
     "prisma": "6.19.3",
     "tailwindcss": "^3.4.17",
     "tsx": "^4.19.0",
@@ -66,6 +66,11 @@
     "node": ">=20"
   },
   "overrides": {
-    "undici": "^6.23.0"
+    "undici": "^6.23.0",
+    "effect": "^3.22.6",
+    "deepmerge-ts": "^8.0.2",
+    "postcss": "$postcss",
+    "@vercel/oidc": "^5.0.1",
+    "nodemailer": "$nodemailer"
   }
 }
