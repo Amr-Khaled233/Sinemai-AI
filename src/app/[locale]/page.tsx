@@ -38,7 +38,9 @@ export default async function LandingPage({ params }: { params: Promise<{ locale
     { label: t('statEquipment'), value: equipmentCount },
     { label: t('statVendors'), value: vendorCount },
     { label: t('statSheets'), value: projectCount },
-  ];
+  ].filter((stat) => stat.value > 0);
+  // A zero reads as "nobody uses this" on a public page, so empty counters are left out.
+  const statCols = ['', 'grid-cols-1', 'grid-cols-2', 'grid-cols-3'][stats.length];
 
   return (
     <div className="space-y-20 pb-4 sm:space-y-28">
@@ -78,7 +80,8 @@ export default async function LandingPage({ params }: { params: Promise<{ locale
           />
         </div>
 
-        <dl className="mt-16 grid grid-cols-3 gap-px overflow-hidden rounded-lg border border-line bg-line">
+        {stats.length > 0 && (
+        <dl className={`mt-16 grid ${statCols} gap-px overflow-hidden rounded-lg border border-line bg-line`}>
           {stats.map((stat) => (
             <div key={stat.label} className="flex flex-col-reverse bg-surface p-5 sm:p-6">
               <dt className="mt-1 text-xs text-muted">{stat.label}</dt>
@@ -88,6 +91,7 @@ export default async function LandingPage({ params }: { params: Promise<{ locale
             </div>
           ))}
         </dl>
+        )}
       </section>
 
       {/* ------------------------------------------------------------ how it works */}
