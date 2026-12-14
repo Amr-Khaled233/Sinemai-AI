@@ -1,5 +1,9 @@
 # Sinemai AI · سينمائي
 
+![sinemai-ai cover](docs/cover.jpg)
+
+**Live:** https://sinemai-ai.vercel.app · Multi-agent AI that turns a screenplay into a production & equipment sheet with a costed budget.
+
 Film and advertising production intelligence. A producer uploads a screenplay or an ad brief;
 the platform returns a **Production & Equipment Sheet**: a scene-by-scene breakdown, a
 camera/lighting/grip package chosen from the platform's catalog and the wider market, the rental
